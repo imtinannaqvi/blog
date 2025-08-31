@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" class="transition-colors duration-300">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title></title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800 transition-colors duration-300">
+
+  <header id="headerDiv" class="flex items-center justify-between mx-3 mt-3 rounded-lg bg-gray-500 p-3" data-aos="fade-down">
+    <i>
+     <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="50" height="50" viewBox="0 0 48 48">
+<linearGradient id="PwyZ_DTfRgFdHLU07K2AAa_GsMdC9NCKCAD_gr1" x1="-357.996" x2="-326.98" y1="-2.256" y2="28.759" gradientTransform="translate(364.481 8.739)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff975f"></stop><stop offset="1" stop-color="#ff7930"></stop></linearGradient><path fill="url(#PwyZ_DTfRgFdHLU07K2AAa_GsMdC9NCKCAD_gr1)" d="M6,9.446v29.105c0,1.901,1.544,3.445,3.445,3.445	h29.111c1.901,0,3.445-1.544,3.445-3.445V9.446c0-1.901-1.544-3.445-3.445-3.445H9.446C7.544,6.001,6,7.545,6,9.446z"></path><path fill="#fff" fill-rule="evenodd" d="M13.001,29.999	l-0.001-12c0-3.312,2.689-6,6.001-6h5.999c3.312,0,6.001,2.688,6.001,6l-0.001,3c0,1.104,0.897,2.001,2.001,2.001s2,0.895,2,1.999	c0,0.731,0.001,3.789,0.001,5c0,3.312-2.689,6-6.001,6h-9.999C15.69,35.999,13.001,33.311,13.001,29.999z M29.001,27.999	c0-1.103-0.897-2-2-2h-7c-1.104,0-2,0.897-2,2c0,1.104,0.896,2,2,2h7C28.103,29.999,29.001,29.103,29.001,27.999z M27.013,18.999	c0-1.103-0.897-2-2-2h-5.024c-1.104,0-2,0.897-2,2c0,1.104,0.896,2,2,2h5.024C26.115,20.999,27.013,20.103,27.013,18.999z" clip-rule="evenodd"></path>
+</svg>
+    </i>
+
+    <ul class="hidden md:flex text-xl text-white font-bold italic gap-6 transition-colors">
+      <li class="hover:bg-gray-800 p-2 rounded-md"><a href="index.html">Home</a></li>
+      <li class="hover:bg-gray-800 p-2 rounded-md"><a href="">Contact</a></li>
+      <li class="hover:bg-gray-800 p-2 rounded-md"><a href="">About</a></li>
+    </ul>
+
+    <div class="flex items-center gap-3">
+      <button id="themeToggle" class="p-2 rounded-md bg-black text-white border border-white hover:bg-white hover:text-black transition">
+        <svg id="themeIcon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" data-mode="light">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12.79A9 9 0 1111.21 3a7 7 0 109.79 9.79z"/>
+        </svg>
+      </button>
+
+      <button id="menu-btn" class="md:hidden p-2 bg-gray-700 text-white rounded-lg">☰</button>
+    </div>
+  </header>
+
+  <nav id="mobile-menu" class="md:hidden hidden mx-3 mt-2 rounded-lg bg-gray-500 text-white overflow-hidden">
+    <ul class="flex flex-col divide-y divide-gray-400/30">
+      <li><a href="index.html" class="block px-4 py-3 hover:bg-gray-600">Home</a></li>
+      <li><a href="" class="block px-4 py-3 hover:bg-gray-600">Contact</a></li>
+      <li><a href="" class="block px-4 py-3 hover:bg-gray-600">About</a></li>
+    </ul>
+  </nav>
+
+  <main class="max-w-6xl mx-auto my-12 px-4 grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+    <div class="lg:col-span-2">
+      <div data-aos="fade-up">
+        <h1 class="text-3xl sm:text-4xl font-bold mb-2">Understanding Web Development Basics</h1>
+        <div class="flex flex-wrap items-center text-gray-500 text-sm mb-6 gap-x-4 gap-y-1">
+          <span>By <strong>John Doe</strong></span>
+          <span>• 2025-08-25</span>
+          <span>• Category: Web Development</span>
+        </div>
+        <img src="/pictures/web.avif" alt="Web Development" class="w-full sm:w-[350px] max-w-full rounded-lg mb-6">
+      </div>
+
+      <article class="card bg-white border p-6 rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300" data-aos="fade-up" data-aos-delay="100">
+        <div class="border-b pb-3 mb-4 text-center">
+          <h2 class="text-2xl font-bold text-gray-800 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+            Web Development Basics
+          </h2>
+          <p class="text-sm text-gray-500">Published on: Aug 30, 2025</p>
+        </div>
+
+        <p class="text-gray-700 leading-relaxed">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+        <p class="text-gray-700 leading-relaxed">
+          <span class="font-semibold text-blue-600">HTML, CSS, and JavaScript</span> are the core building blocks of web development.
+        </p>
+
+        <div class="my-4" data-aos="zoom-in" data-aos-delay="200">
+          <img src="https://cdn.pixabay.com/photo/2018/05/18/15/30/web-design-3411373_1280.jpg"
+               alt="Web Development"
+               class="w-[350px] rounded-lg shadow-lg hover:scale-105 transition-transform duration-300">
+        </div>
+
+        <p class="text-gray-700 leading-relaxed">
+          Curabitur vel libero at lectus rutrum vestibulum vitae ut turpis.
+        </p>
+
+        <p class="text-gray-700 leading-relaxed">
+          Morbi sit amet arcu at leo imperdiet tincidunt.
+        </p>
+
+        <div class="mt-6 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-3 border-t pt-4">
+          <span class="text-sm text-gray-500">Category:
+            <span class="font-medium text-blue-600">Web Development</span>
+          </span>
+          <a href="#" class="text-blue-600 font-semibold hover:underline">Read More →</a>
+        </div>
+      </article>
+
+      <section class="mt-12" data-aos="fade-up" data-aos-delay="150">
+        <h2 class="text-2xl font-bold mb-4">Comments</h2>
+        <form class="space-y-4">
+          <textarea placeholder="Write your comment..." class="w-full p-3 border rounded-lg"></textarea>
+          <input type="text" placeholder="Your Name" class="w-full p-3 border rounded-lg">
+          <input type="email" placeholder="Your Email" class="w-full p-3 border rounded-lg">
+          <button type="submit" class="bg-blue-500 text-white p-3 rounded hover:bg-blue-600">Post Comment</button>
+        </form>
+
+        <div class="mt-6 space-y-4">
+          <div class="border p-3 rounded-lg">
+            <p class="text-gray-800"><strong>Jane Doe:</strong> Great article! Really helped me understand web basics.</p>
+          </div>
+          <div class="border p-3 rounded-lg">
+            <p class="text-gray-800"><strong>Mike Smith:</strong> Very informative. Thanks for sharing!</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <aside class="space-y-8  lg:sticky lg:top-20 bg-gray-500 self-start h-fit" data-aos="fade-left" data-aos-delay="100">
+      <div class="p-4 rounded-md border  shadow-sm mx-2 mt-2">
+        <h3 class="font-semibold mb-2 text-white">Search</h3>
+        <input type="text" placeholder="Search..." class="w-full p-2 border rounded">
+      </div>
+
+      <div class="p-4 rounded-md border  mx-2 shadow-sm">
+        <h3 class="font-semibold mb-2">Categories</h3>
+        <ul class="space-y-2 text-blue-800">
+          <li><a href="#">Web Development</a></li>
+          <li><a href="#">UI/UX Design</a></li>
+          <li><a href="#">Mobile Apps</a></li>
+          <li><a href="#">Productivity</a></li>
+        </ul>
+      </div>
+
+      <div class="p-4 rounded-md border  shadow-sm mx-2 text-black">
+        <h3 class="font-semibold mb-2">Recent Posts</h3>
+        <ul class="space-y-2">
+          <li><a href="#" class="hover:text-blue-600">How I Started My Tech Journey</a></li>
+          <li><a href="#" class="hover:text-blue-600">Boosting Productivity in Tech</a></li>
+          <li><a href="#" class="hover:text-blue-600">Exploring Mobile App Development</a></li>
+        </ul>
+      </div>
+
+      <div class="p-4 rounded-md border  shadow-sm mx-2 ">
+        <h3 class="font-semibold mb-2 text-black">About Me</h3>
+        <p class="text-sm text-gray-600 mb-3">Hi, I’m John! I share tutorials, resources, and tips for aspiring developers and designers.</p>
+      </div>
+    </aside>
+
+  </main>
+
+  <footer id="footerDiv" class="bg-gray-500 p-6 mt-12 transition-colors duration-300" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-start gap-6">
+      <div>
+        <h2 class="text-lg font-bold text-black">Tech-Journey</h2>
+        <p class="text-white mt-2">Sharing insights, tutorials, and tips for <br> aspiring developers and designers.</p>
+      </div>
+
+      <div>
+        <h3 class="font-semibold text-black mb-2">Quick Links</h3>
+        <ul class="flex flex-col gap-2 text-white text-sm">
+          <li><a href="index.html" class="hover:text-blue-500">Home</a></li>
+          <li><a href="/about" class="hover:text-blue-500">About</a></li>
+          <li><a href="/blog" class="hover:text-blue-500">Blog</a></li>
+          <li><a href="/contact" class="hover:text-blue-500">Contact</a></li>
+          <li><a href="/privacy" class="hover:text-blue-500">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-semibold text-black mb-2">Follow Us</h3>
+        <div class="flex gap-4 ">
+          <a href="https://x.com/" class="text-black hover:text-blue-500">Twitter</a>
+          <a href="https://www.linkedin.com/" class="text-black hover:text-blue-500">LinkedIn</a>
+          <a href="https://github.com/" class="text-black hover:text-blue-500">GitHub</a>
+          <a href="https://www.instagram.com/" class="text-black hover:text-blue-500">Instagram</a>
+        </div>
+        <form class="mt-4 flex flex-col sm:flex-row gap-2">
+          <input type="email" placeholder="Your email" class="p-2 rounded border border-gray-300 flex-1">
+          <button type="submit" class="bg-blue-500 text-white p-2 rounded hover:bg-blue-600">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="mt-6 text-sm text-gray-400 text-center">&copy; 2025 TechJourney. All rights reserved.</p>
+  </footer>
+
+ 
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000, 
+      once: true      
+    });
+
+   
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn?.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+
+   
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+    const body = document.body;
+    const header = document.getElementById('headerDiv');
+    const footer = document.getElementById('footerDiv');
+    const cards = document.querySelectorAll('.card');
+
+    const headings = document.querySelectorAll('h1,h2,h3,h4,h5,h6');
+    const paragraphs = document.querySelectorAll('p,span');
+    const links = document.querySelectorAll('a');
+
+    themeToggle.addEventListener('click', () => {
+      body.classList.toggle('bg-gray-50');
+      body.classList.toggle('bg-gray-900');
+      body.classList.toggle('text-gray-800');
+      body.classList.toggle('text-white');
+
+      header.classList.toggle('bg-gray-500');
+      header.classList.toggle('bg-gray-800');
+
+      footer.classList.toggle('bg-gray-100');
+      footer.classList.toggle('bg-gray-900');
+
+      cards.forEach(card => {
+        card.classList.toggle('bg-white');
+        card.classList.toggle('bg-gray-800');
+        card.classList.toggle('text-gray-800');
+        card.classList.toggle('text-white');
+      });
+
+      headings.forEach(h => {
+        h.classList.toggle('text-black');
+        h.classList.toggle('text-white');
+      });
+
+      paragraphs.forEach(p => {
+        p.classList.toggle('text-gray-700');
+        p.classList.toggle('text-gray-300');
+      });
+
+      links.forEach(a => {
+        a.classList.toggle('text-white');
+        a.classList.toggle('text-black');
+      });
+
+      if (themeIcon.getAttribute('data-mode') === 'light') {
+        themeIcon.setAttribute('data-mode','dark');
+        themeIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m8.66-9h-1M4.34 12h-1m12.02 6.02l-.7-.7M6.7 6.7l-.7-.7m12.02 0l-.7.7M6.7 17.3l-.7.7M12 5a7 7 0 100 14 7 7 0 000-14z"/>';
+      } else {
+        themeIcon.setAttribute('data-mode','light');
+        themeIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12.79A9 9 0 1111.21 3a7 7 0 109.79 9.79z"/>';
+      }
+    });
+  </script>
+</body>
+</html>
